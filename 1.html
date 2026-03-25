@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Social Listening Section</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<section class="max-w-7xl mx-auto px-6 py-16">
+  
+  <!-- Heading -->
+  <div class="text-center max-w-3xl mx-auto">
+    <h1 class="text-4xl font-bold text-teal-900">
+      See risk, prove impact, and spot opportunity
+    </h1>
+    <p class="mt-4 text-gray-600">
+      Schedule, engage, monitor, and analyze social media posts so you know exactly what’s driving revenue.
+      Plus, protect your brand with world-class social listening.
+    </p>
+  </div>
+
+  <!-- Content -->
+  <div class="mt-16 grid md:grid-cols-2 gap-12 items-start">
+
+    <!-- Accordion -->
+    <div class="space-y-6">
+
+      <!-- Item 1 -->
+      <div class="border-b pb-4">
+        <button onclick="toggleAccordion(1)" class="flex justify-between w-full text-left">
+          <span class="text-red-500 font-semibold text-lg">
+            Safeguard your brand’s reputation
+          </span>
+          <span id="icon-1">▲</span>
+        </button>
+        <div id="content-1" class="mt-3 text-gray-600">
+          Stay one step ahead of negativity and misinformation with real-time mention alerts,
+          sentiment tracking, and predictive crisis monitoring. Track mentions across 30+ social
+          media networks, 300+ review sites, and 150+ million websites.
+          <br>
+          <a href="#" class="text-blue-600 underline mt-2 inline-block">Learn more</a>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="border-b pb-4">
+        <button onclick="toggleAccordion(2)" class="flex justify-between w-full text-left">
+          <span class="font-semibold text-lg">Prove your social media ROI</span>
+          <span id="icon-2">▼</span>
+        </button>
+        <div id="content-2" class="hidden mt-3 text-gray-600">
+          Measure performance with real-time analytics and reporting tools.
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="border-b pb-4">
+        <button onclick="toggleAccordion(3)" class="flex justify-between w-full text-left">
+          <span class="font-semibold text-lg">Go to market with confidence</span>
+          <span id="icon-3">▼</span>
+        </button>
+        <div id="content-3" class="hidden mt-3 text-gray-600">
+          Make data-driven decisions backed by insights and trends.
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="border-b pb-4">
+        <button onclick="toggleAccordion(4)" class="flex justify-between w-full text-left">
+          <span class="font-semibold text-lg">Streamline your social workflow</span>
+          <span id="icon-4">▼</span>
+        </button>
+        <div id="content-4" class="hidden mt-3 text-gray-600">
+          Simplify scheduling, publishing, and collaboration.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right Card -->
+    <div class="bg-white rounded-xl shadow-lg p-6">
+      <h3 class="font-semibold mb-4">Listening</h3>
+
+      <div class="grid grid-cols-2 gap-4 text-sm">
+        <div class="space-y-2">
+          <div class="flex justify-between">
+            <span>NYT</span>
+            <span class="text-green-500">64%</span>
+          </div>
+          <div class="flex justify-between">
+            <span>WSJ</span>
+            <span class="text-green-500">41%</span>
+          </div>
+          <div class="flex justify-between">
+            <span>USA Today</span>
+            <span class="text-green-500">83%</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Fox</span>
+            <span class="text-red-500">15%</span>
+          </div>
+        </div>
+
+        <div class="bg-gray-100 rounded-lg h-24 flex items-center justify-center text-gray-400">
+          Chart
+        </div>
+
+        <div class="col-span-2 bg-gray-100 rounded-lg h-24 flex items-center justify-center text-gray-400">
+          Map / Social Icons
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+function toggleAccordion(id) {
+  const content = document.getElementById(`content-${id}`);
+  const icon = document.getElementById(`icon-${id}`);
+
+  const isHidden = content.classList.contains('hidden');
+
+  // close all
+  document.querySelectorAll('[id^="content-"]').forEach(el => el.classList.add('hidden'));
+  document.querySelectorAll('[id^="icon-"]').forEach(el => el.textContent = '▼');
+
+  // open selected
+  if (isHidden) {
+    content.classList.remove('hidden');
+    icon.textContent = '▲';
+  }
+}
+</script>
+
+</body>
+</html>

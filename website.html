@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Navbar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="fixed top-0 left-0 w-full bg-white shadow-md z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <!-- Logo -->
+    <div class="text-2xl font-bold text-red-700">
+      Hootsuite
+    </div>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex space-x-8 text-gray-700 font-medium">
+      <li><a href="#" class="hover:text-teal-600">Product^</a></li>
+      <li><a href="#" class="hover:text-teal-600">Intergations^</a></li>
+      <li><a href="#" class="hover:text-teal-600">Industries^</a></li>
+      <li><a href="#" class="hover:text-teal-600">Resources^</a></li>
+      <li><a href="#" class="hover:text-teal-600">Pricing</a></li>
+      <li><a href="#" class="hover:text-teal-600">Enterpricing</a></li>
+    </ul>
+    <!-- CTA Button -->
+    <div class="hidden md:block">
+      <a>
+        login
+      </a>
+      <a href="#" class="bg-black text-white px-5 py-2 rounded-lg bg-black">
+       Start your free Trial
+      </a>
+</nav>
+
+<div class=" py-16 px-6 mt-16  text-center">
+  
+  <!-- Heading -->
+  <h1 class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight mb-6">
+    Drive real business impact <br>
+    with real-time social insights.
+  </h1>
+
+  <!-- Highlight Text -->
+  <h2 class="text-4xl md:text-5xl font-bold mb-8">
+    <span class="text-red-500">Hootsuite</span>
+    <span class="text-gray-900"> makes it easy.</span>
+  </h2>
+
+  <!-- Buttons Row -->
+  <div class="flex justify-center items-center gap-6 mb-6">
+    
+    <!-- Button -->
+    <button class="bg-teal-900 text-white px-6 py-3 rounded-lg font-semibold hover:bg-teal-800 transition">
+      Request a demo
+    </button>
+
+    <!-- Link -->
+    <a href="#" class="text-teal-900 font-semibold underline">
+      Start your free trial
+    </a>
+
+  </div>
+
+  <!-- Bottom Paragraph -->
+  <p class="text-gray-700 max-w-2xl mx-auto">
+    Woman in suit jacket surrounded by social listening and social media management dashboard features
+  </p>
+
+</div>
+  <img src="c:\Users\p c\Downloads\WhatsApp Image 2026-03-24 at 2.49.50 AM.jpeg" alt="" srcset="">
+ 
+  <body class="bg-gray-50 text-gray-800">
+<section class="max-w-7xl mx-auto px-6 py-16">
+  
+  <!-- Heading -->
+  <div class="text-center max-w-3xl mx-auto">
+    <h1 class="text-4xl font-bold text-teal-900">
+      See risk, prove impact, and spot opportunity
+    </h1>
+    <p class="mt-4 text-black">
+      Schedule, engage, monitor, and analyze social media posts so you know exactly what’s driving revenue.
+      Plus, protect your brand with world-class social listening.
+    </p>
+  </div>
+
+  <!-- Content -->
+  <div class="mt-16 grid md:grid-cols-2 gap-12 items-start">
+
+    <!-- Accordion -->
+    <div class="space-y-6">
+
+      <!-- Item 1 -->
+      <div class="border-b pb-4">
+        <button onclick="toggleAccordion(1)" class="flex justify-between w-full text-left">
+          <span class="text-red-600 font-semibold text-lg">
+            Safeguard your brand’s reputation
+          </span>
+          <span id="icon-1">^</span>
+        </button>
+        <div id="content-1" class="mt-3 text-black">
+          Stay one step ahead of negativity and misinformation with real-time mention alerts,
+          sentiment tracking, and predictive crisis monitoring. Track mentions across 30+ social
+          media networks, 300+ review sites, and 150+ million websites.
+          <br>
+          <a href="#" class="text-blue-600 underline mt-2 inline-block">Learn more</a>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="border-b pb-4">
+        <button onclick="toggleAccordion(2)" class="flex justify-between w-full text-left">
+          <span class="font-semibold text-lg">Prove your social media ROI</span>
+          <span id="icon-2">^</span>
+        </button>
+        <div id="content-2" class="hidden mt-3 text-gray-600">
+          Measure performance with real-time analytics and reporting tools.
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="border-b pb-4">
+        <button onclick="toggleAccordion(3)" class="flex justify-between w-full text-left">
+          <span class="font-semibold text-lg">Go to market with confidence</span>
+          <span id="icon-3">^</span>
+        </button>
+        <div id="content-3" class="hidden mt-3 text-gray-600">
+          Make data-driven decisions backed by insights and trends.
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="border-b pb-4">
+        <button onclick="toggleAccordion(4)" class="flex justify-between w-full text-left">
+          <span class="font-semibold text-lg">Streamline your social workflow</span>
+          <span id="icon-4">^</span>
+        </button>
+        <div id="content-4" class="hidden mt-3 text-gray-600">
+          Simplify scheduling, publishing, and collaboration.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right Card -->
+    
+      <img src="c:\Users\p c\Downloads\Brand_reputation (1).webp" alt="" srcset="">
+      
+    </div>
+
+  </div>
+</section>
+
+<script>
+function toggleAccordion(id) {
+  const content = document.getElementById(`content-${id}`);
+  const icon = document.getElementById(`icon-${id}`);
+
+  const isHidden = content.classList.contains('hidden');
+
+  // close all
+  document.querySelectorAll('[id^="content-"]').forEach(el => el.classList.add('hidden'));
+  document.querySelectorAll('[id^="icon-"]').forEach(el => el.textContent = '^');
+
+  // open selected
+  if (isHidden) {
+    content.classList.remove('hidden');
+    icon.textContent = '^';
+  }
+}
+</script>
+
+<section class="max-w-7xl mx-auto px-6 py-16">
+
+  <!-- Heading -->
+  <h2 class="text-3xl md:text-4xl font-bold text-center text-teal-900 mb-16">
+    What can Hootsuite do for you?
+  </h2>
+
+  <!-- Grid -->
+  <div class="grid md:grid-cols-3 gap-10 text-center">
+
+    <!-- Box 1 -->
+    <div class="border-r md:pr-6">
+      <h3 class="text-5xl font-bold text-red-500 mb-4">46%</h3>
+      <p class="text-gray-600 mb-6">
+        Barceló Hotel Group used Hootsuite to centralize their brand strategy,
+        deliver better customer care, and grow new followers by 46%.
+      </p>
+      <div class="flex justify-center">
+       <img src="https://images.ctfassets.net/ta4ffdi8h2om/6iTKIPKevoYAQ0WAZgGIV0/762e074227185f7a14736d85efac759a/university-of-georgia-seeklogo-4_1__2_.svg" alt="" srcset="">
+      </div>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="border-r md:px-6">
+      <h3 class="text-5xl font-bold text-red-500 mb-4">$1.5m</h3>
+      <p class="text-gray-600 mb-6">
+        DaVita saved an equivalent of $1.5 million in ad value with the help of
+        Hootsuite Amplify and their team of employee ambassadors.
+      </p>
+      <div class="flex justify-center">
+        <img src="https://images.ctfassets.net/ta4ffdi8h2om/N1aYJSBhhNpY9MpfpicGi/8f17b340e8b84fb1a9514b672be5ceef/Group__5_.svg" alt="logo">
+      </div>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="md:pl-6">
+      <h3 class="text-5xl font-bold text-red-500 mb-4">31%</h3>
+      <p class="text-gray-600 mb-6">
+        Mapfre grew their online interactions by 31% using Hootsuite Enterprise
+        to consolidate their account management to a single platform.
+      </p>
+      <div class="flex justify-center">
+        <img src="https://images.ctfassets.net/ta4ffdi8h2om/71fe02QKgMC6ILxF8f0wNx/126b93664f3bf97c1947bcc6f4e295b2/g2954__3_.svg" alt="logo">
+      </div>
+    </div>
+
+  </div>
+</section>
+<div class="flex items-center justify-between bg-gray-100 p-10">
+  <div class="m-9 w-1/2">
+   <img src="c:\Users\p c\Downloads\Trends2026-HomePage-Banner.webp" alt="" srcset="">
+  </div>
+   <div class="w-1/2 pl-6">
+    <h2 class="text-4xl font-bold text-black mb-4">Just dropped: 2026 Social Media <br>Trend Report</h2>
+    <p class="text-black mb-6">Download this year’s free trend report and get in-depth <br>
+      data, insight from platform insiders, takeaways for your leadership team, and tactical guidance <br>
+      for analyzing and tracking trends.</p>
+     <button class="bg-black text-white px-4 py-2 rounded-lg hover:bg-black-600">
+    Read the report
+  </button>
+    </div>   
+</div>
+<h2 class="text-3xl md:text-4xl font-bold text-center text-teal-900 mb-10">
+   Save time, simplify, and grow faster on <br>social media
+  </h2>
+  <p class="text-black text-center font-medium">Hootsuite is designed to help you manage social media faster, smarter, and with way less effort. </p>
+
+
+</section>
+<div class="flex items-center justify-between ">
+  <div class="m-9 w-1/2">
+  <img src="c:\Users\p c\Downloads\02_Boost_engagement.webp" alt="" srcset="">
+  </div>
+   <div class="w-1/2 pl-6">
+    <h2 class="text-4xl font-bold text-black mb-4">Boost engagement, reach, and follower count with less effort</h2>
+    <p class="text-black mb-6">See the content that brings in the most engagement and revenue and measure <br>
+      how you’re performing against your competitors. Plus, get personalized <br>
+      suggestions for how to win in your industry. And, with reports that show you<br>
+       the best time to post for every network, you can say goodbye to hop-scotching <br>
+       between network tabs for good.</p>
+       <a href="#" class="text-black font-semibold underline">
+      Learn More
+     </a>
+   </div>   
+</div>
+
+<div class="flex items-center justify-between p-10">
+   <div class="w-1/2 pl-6">
+    <h2 class="text-4xl font-bold text-black mb-4">Respond to social media messages and comments in one place</h2>
+    <p class="text-black mb-6">Bring all your engagements to a single inbox for private and public messaging. <br>
+      Reply to DMs and comments faster with saved and suggested replies, automated <br>
+      Instagram DMs, and message routing. Tackle your inbox as a team with message<br>
+       assignments, internal notes, and more.</p>
+       <a href="#" class="text-black font-semibold underline">
+      Learn More
+     </a>
+   </div>   
+   <div class="m-9 w-1/2">
+  <img src="c:\Users\p c\Downloads\03_Respond.webp" alt="" srcset="">
+  </div>
+</div>
+
+  </section>
+<div class="flex items-center justify-between ">
+  <div class="m-9 w-1/2">
+  <img src="c:\Users\p c\Downloads\04_Viral.webp" alt="" srcset="">
+  </div>
+   <div class="w-1/2 pl-6">
+    <h2 class="text-4xl font-bold text-black mb-4">Stay ahead of the latest trends and boost your chances of going viral</h2>
+    <p class="text-black mb-6">Figure out exactly what engages your audience with trend tracking and discovery <br>
+      streams. View hot topics by industry and then have AI instantly draft posts based<br>
+       on those trends. You can also search by topic, company, and hashtag to discover<br>
+        what’s getting the most action in your niche.</p>
+       <a href="#" class="text-black font-semibold underline">
+      Learn More
+     </a>
+   </div>   
+</div>
+
+<div class="flex items-center justify-between p-10">
+   <div class="w-1/2 pl-6">
+    <h2 class="text-4xl font-bold text-black mb-4">Beat your competitors to the next big thing</h2>
+    <p class="text-black mb-6">Track the performance, posting frequency, and strategies of your competitors<br>
+       across all media. Keep an eye on the public’s perception of your competitors with <br>
+       thorough sentiment analyses that show what people think and say about your <br>
+       brand and competitors. </p>
+       <a href="#" class="text-black font-semibold underline">
+      Learn More
+     </a>
+   </div>   
+   <div class="m-9 w-1/2">
+  <img src="c:\Users\p c\Downloads\05_Competitive_Benchmarking.webp" alt="" srcset="">
+  </div>
+</div>
+
+</section>
+<div class="flex items-center justify-between ">
+  <div class="m-9 w-1/2">
+  <img src="c:\Users\p c\Downloads\06_Amplify.webp" alt="" srcset="">
+  </div>
+   <div class="w-1/2 pl-6">
+    <h2 class="text-4xl font-bold text-black mb-4">Turn passionate employee advocates into engagement and reach</h2>
+    <p class="text-black mb-6">Don’t miss out on your greatest untapped growth lever — employee advocacy.<br>
+       Hootsuite Amplify provides your team with pre-approved, on-brand content for<br>
+        your employees to share across their social networks in seconds. </p>
+       <a href="#" class="text-black font-semibold underline">
+      Learn More
+     </a>
+   </div>   
+</div>
+
+
+</body>
+</html>
